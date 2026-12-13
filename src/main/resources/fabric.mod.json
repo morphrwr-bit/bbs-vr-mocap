@@ -14,7 +14,7 @@
 		"fabricloader": ">=0.16.0",
 		"minecraft": "~1.20.1",
 		"java": ">=17",
-		"bbs": ">=2.7",
+		"bbs": ">=2.7-1.20.1",
 		"vivecraft": "*"
 	}
 }
