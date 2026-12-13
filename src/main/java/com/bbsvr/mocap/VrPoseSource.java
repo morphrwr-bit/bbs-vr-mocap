@@ -44,7 +44,7 @@ public final class VrPoseSource
         VRBodyPartData left = api.isLeftHanded() ? main : off;
         VRBodyPartData right = api.isLeftHanded() ? off : main;
 
-        return new VrFrame(head.getYaw(), head.getPitch(), pos(left), pos(right));
+        return new VrFrame((float) head.getYaw(), (float) head.getPitch(), pos(left), pos(right));
     }
 
     private static Vec3d pos(VRBodyPartData part)
